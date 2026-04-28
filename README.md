@@ -98,13 +98,6 @@ This project provides hands-on understanding of key concepts in **Generative AI 
 
 ---
 
-## 🚀 Future Improvements
-
-* Modularize each experiment into separate notebooks
-* Improve model performance with hyperparameter tuning
-* Add more datasets and real-world applications
-
----
 
 ## 👩‍💻 Author
 
